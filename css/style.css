@@ -37,14 +37,24 @@
   --base-font-size: 17.5px;
 }
 
-/* 切換為圓圓時自動切換為晴空藍主題 */
-body[data-guide="yuanyuan"] {
-  --accent: #1d6fa5;
-  --accent-dark: #144e78;
-  --accent-light: #e7f3fb;
-  --accent-soft: #c5e2f6;
-  --accent-rgb: 29, 111, 165;
-  --bg-page: #f2f6fa;
+/* 切換為台語聲道時自動切換為溫暖在地橘主題 */
+body[data-channel="taigi"] {
+  --accent: #c96a1b;
+  --accent-dark: #9a4d0e;
+  --accent-light: #fff4e6;
+  --accent-soft: #fad9b4;
+  --accent-rgb: 201, 106, 27;
+  --bg-page: #faf6f1;
+}
+
+/* 預留客語聲道主題（客家桐花藍紫） */
+body[data-channel="hakka"] {
+  --accent: #5b5ea6;
+  --accent-dark: #3e407a;
+  --accent-light: #eef0fb;
+  --accent-soft: #cfd3f2;
+  --accent-rgb: 91, 94, 166;
+  --bg-page: #f4f5fa;
 }
 
 /* 長輩友善大字模式：掛載於 html（root）確保全站 rem 字級確實等比例放大 */
@@ -1063,12 +1073,46 @@ button, input, select {
   border-bottom: 1px solid var(--border-color);
 }
 
+.selector-caption-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  flex-wrap: wrap;
+}
+
 .selector-caption {
   display: block;
   font-size: 0.78rem;
   font-weight: 700;
   color: var(--ink-muted);
-  margin-bottom: 0.5rem;
+}
+
+.channel-reserved-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.14rem 0.5rem;
+  border-radius: 999px;
+  background: #eef0fb;
+  color: #4f5296;
+  border: 1px dashed #c2c6ec;
+}
+
+.channel-icon-badge {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: var(--bg-subtle);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  flex-shrink: 0;
+}
+
+.guide-choice-card.active .channel-icon-badge {
+  background: #ffffff;
 }
 
 .guide-choice-grid {

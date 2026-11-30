@@ -6,6 +6,8 @@
   "scripts": {
     "start": "node server.js",
     "audio:update": "node scripts/generate-audio.js",
+    "audio:mandarin": "node scripts/generate-audio.js --channel=mandarin",
+    "audio:taigi": "node scripts/generate-audio.js --channel=taigi",
     "audio:force": "node scripts/generate-audio.js --force"
   },
   "dependencies": {

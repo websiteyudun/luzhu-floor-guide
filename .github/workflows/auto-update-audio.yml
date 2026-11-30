@@ -26,8 +26,8 @@ jobs:
       - name: 安裝語音生成套件
         run: npm install
 
-      - name: 增量更新變動文字的 MP3 音檔
-        run: node scripts/generate-audio.js
+      - name: 增量更新國語聲道變動文字的 MP3 音檔
+        run: node scripts/generate-audio.js --channel=mandarin
 
       - name: 自動提交並推送更新後的 MP3 與清單
         run: |

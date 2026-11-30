@@ -1,21 +1,22 @@
 /**
- * 自動生成的導覽語音 MP3 清單與文字指紋檔（請勿手動修改）
+ * 自動生成的多語導覽語音 MP3 清單與文字指紋檔（請勿手動修改）
  * 由 scripts/generate-audio.js 自動維護
  */
 window.AUDIO_MANIFEST = {
-  "generatedAt": "2026-11-27T09:30:23.996Z",
+  "generatedAt": "2026-11-30T13:31:11.154Z",
   "voices": {
-    "zhuzhu": "zh-TW-HsiaoChenNeural",
-    "yuanyuan": "zh-CN-YunxiNeural"
+    "mandarin": "zh-TW-HsiaoChenNeural",
+    "taigi": "ithuan-hapsing (via taigi-teaching-agent)",
+    "hakka": "reserved"
   },
-  "zhuzhu": {
+  "mandarin": {
     "welcome": {
       "file": "welcome.mp3",
       "hash": "0db44242"
     },
     "overview-overview": {
       "file": "overview-overview.mp3",
-      "hash": "a777109f"
+      "hash": "173fa009"
     },
     "overview-1f": {
       "file": "overview-1f.mp3",
@@ -158,154 +159,155 @@ window.AUDIO_MANIFEST = {
       "hash": "1b611461"
     }
   },
-  "yuanyuan": {
+  "taigi": {
     "welcome": {
       "file": "welcome.mp3",
-      "hash": "fd4fbe17"
+      "hash": "6067c70a"
     },
     "overview-overview": {
       "file": "overview-overview.mp3",
-      "hash": "fa2974ac"
+      "hash": "98f6b0d0"
     },
     "overview-1f": {
       "file": "overview-1f.mp3",
-      "hash": "b2467bec"
+      "hash": "41033f71"
     },
     "1f-service": {
       "file": "1f-service.mp3",
-      "hash": "11d49d1c"
+      "hash": "ce569517"
     },
     "1f-waiting": {
       "file": "1f-waiting.mp3",
-      "hash": "45cac9f8"
+      "hash": "8676d226"
     },
     "1f-counter": {
       "file": "1f-counter.mp3",
-      "hash": "eb0b8327"
+      "hash": "644c8d79"
     },
     "1f-tax": {
       "file": "1f-tax.mp3",
-      "hash": "4f3e1654"
+      "hash": "9a311daa"
     },
     "1f-registration": {
       "file": "1f-registration.mp3",
-      "hash": "5b425032"
+      "hash": "f680e9af"
     },
     "1f-cadaster": {
       "file": "1f-cadaster.mp3",
-      "hash": "a7388fbc"
+      "hash": "771f8e29"
     },
     "1f-nursing": {
       "file": "1f-nursing.mp3",
-      "hash": "557044e5"
+      "hash": "919a2529"
     },
     "1f-elevator": {
       "file": "1f-elevator.mp3",
-      "hash": "843663d5"
+      "hash": "60d393a6"
     },
     "1f-restroom": {
       "file": "1f-restroom.mp3",
-      "hash": "2b69bfed"
+      "hash": "34785d7c"
     },
     "overview-2f": {
       "file": "overview-2f.mp3",
-      "hash": "faeefca6"
+      "hash": "00ce1532"
     },
     "2f-landvalue": {
       "file": "2f-landvalue.mp3",
-      "hash": "e9850e08"
+      "hash": "2ad3a352"
     },
     "2f-admin": {
       "file": "2f-admin.mp3",
-      "hash": "fe42dc3f"
+      "hash": "2d066e62"
     },
     "2f-archives-reading": {
       "file": "2f-archives-reading.mp3",
-      "hash": "45edf1c6"
+      "hash": "3fc03d61"
     },
     "2f-accounting": {
       "file": "2f-accounting.mp3",
-      "hash": "def396e5"
+      "hash": "886b1e1b"
     },
     "2f-personnel": {
       "file": "2f-personnel.mp3",
-      "hash": "8ede933d"
+      "hash": "8a243e82"
     },
     "2f-archives-room": {
       "file": "2f-archives-room.mp3",
-      "hash": "eff0350a"
+      "hash": "1ea13ea0"
     },
     "2f-library": {
       "file": "2f-library.mp3",
-      "hash": "4c2b9bb0"
+      "hash": "ef4a58a3"
     },
     "2f-valuation-storage": {
       "file": "2f-valuation-storage.mp3",
-      "hash": "07e2f7be"
+      "hash": "2e1d2d43"
     },
     "2f-conference": {
       "file": "2f-conference.mp3",
-      "hash": "2c067280"
+      "hash": "8e7c8b6f"
     },
     "2f-secretariat": {
       "file": "2f-secretariat.mp3",
-      "hash": "6be7c3f8"
+      "hash": "04a8549c"
     },
     "2f-director": {
       "file": "2f-director.mp3",
-      "hash": "ca11d1fb"
+      "hash": "a78cdecb"
     },
     "2f-restroom": {
       "file": "2f-restroom.mp3",
-      "hash": "95e03d92"
+      "hash": "c5285d38"
     },
     "overview-3f": {
       "file": "overview-3f.mp3",
-      "hash": "187283be"
+      "hash": "13ca0ff8"
     },
     "3f-survey": {
       "file": "3f-survey.mp3",
-      "hash": "b1fca6df"
+      "hash": "43cd5544"
     },
     "3f-supplement": {
       "file": "3f-supplement.mp3",
-      "hash": "b6823b25"
+      "hash": "75ed5056"
     },
     "3f-waiting": {
       "file": "3f-waiting.mp3",
-      "hash": "e72d24ab"
+      "hash": "6376d9db"
     },
     "3f-info": {
       "file": "3f-info.mp3",
-      "hash": "01fe26ec"
+      "hash": "483cda40"
     },
     "3f-server": {
       "file": "3f-server.mp3",
-      "hash": "84b7d854"
+      "hash": "977f1c85"
     },
     "3f-classroom": {
       "file": "3f-classroom.mp3",
-      "hash": "988a7706"
+      "hash": "d01273d9"
     },
     "3f-map-storage": {
       "file": "3f-map-storage.mp3",
-      "hash": "fc0c53e2"
+      "hash": "626e4ddc"
     },
     "3f-reg-storage": {
       "file": "3f-reg-storage.mp3",
-      "hash": "01d7fb95"
+      "hash": "25b994ac"
     },
     "3f-conference": {
       "file": "3f-conference.mp3",
-      "hash": "283143be"
+      "hash": "23fce37b"
     },
     "3f-recreation": {
       "file": "3f-recreation.mp3",
-      "hash": "ce61eafb"
+      "hash": "c76ccf2e"
     },
     "3f-restroom": {
       "file": "3f-restroom.mp3",
-      "hash": "a69ca325"
+      "hash": "6303d9c4"
     }
-  }
+  },
+  "hakka": {}
 };

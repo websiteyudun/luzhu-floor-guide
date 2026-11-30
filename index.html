@@ -10,7 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
-<body data-guide="zhuzhu">
+<body data-channel="mandarin">
   <!-- 頂部機關標題與工具列 -->
   <header class="site-header">
     <div class="header-inner">
@@ -19,22 +19,15 @@
           <img id="headerBrandAvatar" src="assets/images/mascot-zhuzhu.png" alt="" />
         </div>
         <div class="brand-text">
-          <h1>桃園市蘆竹地政事務所 <span class="title-pill">樓層語音導覽</span></h1>
-          <p class="brand-sub">服務轄區：蘆竹區・大園區 ｜ 1F 登記櫃檯・2F 地價行政・3F 測量資訊</p>
+          <h1>桃園市蘆竹地政事務所 <span class="title-pill">國・台語樓層導覽</span></h1>
+          <p class="brand-sub">服務轄區：蘆竹區・大園區 ｜ 導覽員：竹竹（支援國語／台語雙聲道）</p>
         </div>
       </div>
 
       <div class="header-actions">
-        <!-- 快速切換導覽員（竹竹 / 圓圓） -->
-        <div class="guide-pill-switch" role="group" aria-label="選擇導覽員">
-          <button type="button" class="guide-pill-btn active" data-select-guide="zhuzhu" aria-pressed="true">
-            <img src="assets/images/mascot-zhuzhu.png" alt="竹竹" />
-            <span>竹竹</span>
-          </button>
-          <button type="button" class="guide-pill-btn" data-select-guide="yuanyuan" aria-pressed="false">
-            <img src="assets/images/mascot-yuanyuan.png" alt="圓圓" />
-            <span>圓圓</span>
-          </button>
+        <!-- 快速切換導覽聲道（國語 / 台語，並預留客語擴充） -->
+        <div class="guide-pill-switch" id="headerChannelSwitch" role="group" aria-label="選擇導覽聲道">
+          <!-- 由 JS 依 DATA.channels 動態產生 -->
         </div>
 
         <button type="button" id="fontLargeBtn" class="util-btn" data-font-scale="large" aria-pressed="false" title="切換大字模式（再點一次恢復標準）">
@@ -179,31 +172,21 @@
       </div>
     </section>
 
-    <!-- 右側導覽台：竹竹 & 圓圓 角色切換 + 語音播放 + 課室業務說明 -->
-    <aside class="guide-column" id="guideColumn" aria-label="吉祥物語音導覽台">
+    <!-- 右側導覽台：竹竹主講 ＋ 國語／台語聲道切換（預留客語） -->
+    <aside class="guide-column" id="guideColumn" aria-label="竹竹多語語音導覽台">
       <div class="guide-card">
-        <!-- 導覽員選擇器（由民眾自行選擇一位導覽員） -->
+        <!-- 導覽聲道選擇器（國語 / 台語 / 客語預留） -->
         <div class="guide-selector-header">
-          <span class="selector-caption">請選擇您的專屬導覽員</span>
-          <div class="guide-choice-grid" role="radiogroup" aria-label="選擇導覽員">
-            <button type="button" class="guide-choice-card active" data-select-guide="zhuzhu" role="radio" aria-checked="true">
-              <img src="assets/images/mascot-zhuzhu.png" alt="竹竹" />
-              <div class="choice-meta">
-                <strong>竹竹</strong>
-                <span>親切服務・台灣女聲</span>
-              </div>
-            </button>
-            <button type="button" class="guide-choice-card" data-select-guide="yuanyuan" role="radio" aria-checked="false">
-              <img src="assets/images/mascot-yuanyuan.png" alt="圓圓" />
-              <div class="choice-meta">
-                <strong>圓圓</strong>
-                <span>陽光測繪・台灣男聲</span>
-              </div>
-            </button>
+          <div class="selector-caption-row">
+            <span class="selector-caption">請選擇語音導覽聲道</span>
+            <span id="hakkaReservedBadge" class="channel-reserved-tag">🌸 客語聲道籌備中</span>
+          </div>
+          <div class="guide-choice-grid" id="channelChoiceGrid" role="radiogroup" aria-label="選擇語音導覽聲道">
+            <!-- 由 JS 依 DATA.channels 動態產生 -->
           </div>
         </div>
 
-        <!-- 吉祥物立繪與聲波狀態區 -->
+        <!-- 吉祥物竹竹立繪與聲波狀態區 -->
         <div class="mascot-stage" id="mascotStage">
           <div class="mascot-bg-glow" aria-hidden="true"></div>
           <div class="mascot-visual">
@@ -212,9 +195,9 @@
           <div class="mascot-status-side">
             <div class="mascot-name-row">
               <h3 id="mascotName">竹竹</h3>
-              <span id="mascotVoiceTag" class="voice-tag">台灣女聲</span>
+              <span id="mascotVoiceTag" class="voice-tag">國語聲道</span>
             </div>
-            <p id="mascotRoleText" class="mascot-role">親切服務導覽員</p>
+            <p id="mascotRoleText" class="mascot-role">蘆竹地政專屬導覽員</p>
 
             <!-- 語音播放聲波動畫 -->
             <div class="speaking-indicator" id="speakingIndicator" aria-live="polite">
@@ -332,11 +315,11 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <p>
-        <strong>桃園市蘆竹地政事務所</strong> 樓層與空間配置互動語音導覽 ｜ 導覽角色：竹竹、圓圓
+        <strong>桃園市蘆竹地政事務所</strong> 樓層與空間配置多語互動語音導覽 ｜ 導覽員：竹竹（國語・台語雙聲道，客語擴充預留）
       </p>
       <p class="footer-meta">
         資料參考來源：<a href="https://www.luzhu-land.tycg.gov.tw/cp.aspx?n=14391" target="_blank" rel="noopener noreferrer">蘆竹地政事務所官網樓層導覽</a>
-        ｜ 建議使用 Edge / Chrome 瀏覽器以獲得最自然的台灣中文語音體驗
+        ｜ 台語語音合成技術支援：意傳科技「媠聲」
       </p>
     </div>
   </footer>
