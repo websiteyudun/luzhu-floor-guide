@@ -3,7 +3,7 @@
  * 由 scripts/generate-audio.js 自動維護
  */
 window.AUDIO_MANIFEST = {
-  "generatedAt": "2026-11-30T13:31:11.154Z",
+  "generatedAt": "2026-11-30T13:36:42.341Z",
   "voices": {
     "mandarin": "zh-TW-HsiaoChenNeural",
     "taigi": "ithuan-hapsing (via taigi-teaching-agent)",
