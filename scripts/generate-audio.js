@@ -230,7 +230,7 @@ async function synthesizeTaigi(text, outPath) {
     if (wavPaths.length === 1) {
       execFileSync(
         TAIGI_FFMPEG,
-        ["-y", "-i", wavPaths[0], "-ac", "1", "-ar", "24000", "-b:a", "48k", outPath],
+        ["-y", "-i", wavPaths[0], "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ac", "1", "-ar", "24000", "-b:a", "48k", outPath],
         { stdio: "pipe", timeout: 30000 }
       );
     } else {
@@ -242,7 +242,7 @@ async function synthesizeTaigi(text, outPath) {
 
       execFileSync(
         TAIGI_FFMPEG,
-        ["-y", "-f", "concat", "-safe", "0", "-i", listFile, "-ac", "1", "-ar", "24000", "-b:a", "48k", outPath],
+        ["-y", "-f", "concat", "-safe", "0", "-i", listFile, "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-ac", "1", "-ar", "24000", "-b:a", "48k", outPath],
         { stdio: "pipe", timeout: 45000 }
       );
     }
