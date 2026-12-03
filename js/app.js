@@ -620,7 +620,7 @@
   }
 
   function populateVoiceDropdown() {
-    const ch = DATA.channels[state.channelId];
+    if (!dom.voiceSelect) return;
     const isMandarin = state.channelId === "mandarin";
 
     // 僅國語聲道顯示瀏覽器 zh-TW 備援試聽選單；台語／客語直接顯示預錄語音狀態避免混淆
