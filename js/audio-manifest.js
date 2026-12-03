@@ -3,11 +3,11 @@
  * 由 scripts/generate-audio.js 自動維護
  */
 window.AUDIO_MANIFEST = {
-  "generatedAt": "2026-12-03T01:06:26.513Z",
+  "generatedAt": "2026-12-03T01:28:54.359Z",
   "voices": {
     "mandarin": "zh-TW-HsiaoChenNeural",
     "taigi": "ithuan-hapsing (via taigi-teaching-agent)",
-    "hakka": "hakka.gov.tw (四縣腔-女聲)"
+    "hakka": "reserved"
   },
   "mandarin": {
     "welcome": {
